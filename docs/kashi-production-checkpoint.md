@@ -1,0 +1,3 @@
+# Kashi Connect production checkpoint
+
+All 67 migration files through 069 applied successfully on 2026-12-10. Numbering skips 050 and 056 in source. Database temporary write/read/rollback test passed. Security advisor still reports 2 RLS no-policy notices, 4 mutable search paths, 1 public extension, 6 anonymous and 16 authenticated security-definer execution warnings; review intended grants before changing. No production readiness claim. Required gates: CI lint/typecheck/test/build, dependency audit, account isolation and webhook tests, hosting environment secrets and Meta configuration. Never commit secrets. Main branch unchanged.
